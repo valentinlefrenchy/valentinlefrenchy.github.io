@@ -1,4 +1,4 @@
-const C='clairotools-v7';
+const C='clairotools-v8';
 const BASE=new URL('./',self.registration.scope);
 const FILES=[
   '', 'index.html', 'a-propos.html', 'contact.html', 'confidentialite.html',
